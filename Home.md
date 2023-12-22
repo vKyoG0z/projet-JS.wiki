@@ -22,11 +22,11 @@ Chaque routeur gère des fonctionnalités spécifiques comme la création de gro
 
 ## Choix Technologiques
 
-- **Express.js** - Choisi pour sa légèreté, sa robustesse et sa facilité de mise en place pour la création des routes et des points d'entrée de l'application.
+- **Express.js** - Utilisé pour la création des routes et des points d'entrée de l'application.
 
-- **Prisma.js** - Sélectionné pour sa simplicité dans l'interaction avec la base de données et son ORM offrant une approche déclarative pour manipuler les données.
+- **Prisma.js** - Utilisé pour intéragir avec la base de données simplement et efficacement.
 
-- **Sessions pour l'Authentification** - La gestion de sessions est utilisée pour maintenir l'état de l'authentification des utilisateurs, permettant ainsi de restreindre l'accès aux fonctionnalités spécifiques en fonction de l'état de connexion.
+- **Sessions pour l'Authentification** - La gestion de sessions est utilisée pour maintenir l'état de l'authentification des utilisateurs, permettant de restreindre l'accès aux fonctionnalités spécifiques en fonction de l'état de connexion.
 
 ## Implémentation Principale
 
