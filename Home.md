@@ -18,7 +18,7 @@
    - `groupRouter.js`
    - `taskRouter.js`
    - `userRouter.js`
-   Chaque routeur gère des fonctionnalités spécifiques comme la création de groupes, la gestion des utilisateurs, etc.
+Chaque routeur gère des fonctionnalités spécifiques comme la création de groupes, la gestion des utilisateurs, etc.
 
 ## Choix Technologiques
 
