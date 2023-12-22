@@ -2,9 +2,8 @@
 
 ## Structure du Projet
 
-1. **Racine** 
-- Index.js
-Fichier principal du projet où sont définies les configurations du serveur Express, la gestion des sessions et la liaison avec les différents routeurs.
+1. **Racine** - Fichier principal du projet où sont définies les configurations du serveur Express, la gestion des sessions et la liaison avec les différents routeurs.
+   - `index.js`
 
 2. **Pages** - Répertoire contenant les fichiers HTML pour les différentes pages de l'application :
    - `dashboard.html`
