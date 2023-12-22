@@ -28,7 +28,7 @@ Choix Technologiques
 2. Implémentation Principale
 -Authentification et Comptes Utilisateurs Gérés par les routes définies dans userRouter.js, permettant aux utilisateurs de s'inscrire (/users/inscription) et de se connecter (/login).
 
--Gestion des Groupes Prise en charge par groupRouter.js, permettant la création de groupes (/group/create-group) et la récupération des groupes d'un utilisateur connecté (/group/user-groups).
+- Gestion des Groupes Prise en charge par groupRouter.js, permettant la création de groupes (/group/create-group) et la récupération des groupes d'un utilisateur connecté (/group/user-groups).
 
 3. Configuration de la Base de Données
 L'application utilise une base de données MySQL hébergée sur AlwaysData, avec le schéma défini dans schema.prisma qui établit les relations entre les entités User et Group pour la gestion des utilisateurs et des groupes.
