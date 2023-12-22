@@ -12,7 +12,7 @@
    - `inscription.html`
    - `login.html`
 
-3. **Prisma** - Répertoire contenant le schéma de la base de données défini dans `schema.prisma` pour les entités User et Group, utilisées pour la persistance des données.
+3. **Prisma** - Répertoire contenant le schéma de la base de données défini dans `schema.prisma` pour les entités User et Group, utilisées pour la gestion des données.
 
 4. **Routers** - Contient les routeurs Express pour la gestion des requêtes spécifiques :
    - `groupRouter.js`
